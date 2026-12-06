@@ -1,0 +1,9 @@
+Student Name         Grade
+--------------------------
+Alex                    92
+Jordan                  85
+Taylor                  78
+Morgan                  95
+Casey                   88
+--------------------------
+Class Average        87.60

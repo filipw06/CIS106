@@ -1,0 +1,12 @@
+Student Name         Average
+----------------------------
+Alex                   91.67
+Jordan                 85.00
+Taylor                 80.67
+Morgan                 94.33
+Casey                  88.00
+
+Class average for each grade:
+Grade 1: 87.60
+Grade 2: 88.40
+Grade 3: 87.80

@@ -1,0 +1,12 @@
+Player Last Name     Batting Average
+------------------------------------
+Smith                          0.267
+Johnson                        0.300
+Williams                       0.285
+Brown                          0.312
+Jones                          0.254
+Garcia                         0.291
+Miller                         0.278
+Davis                          0.305
+Wilson                         0.263
+Anderson                       0.296
