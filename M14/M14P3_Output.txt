@@ -1,0 +1,7 @@
+STUDENT TUITION BY DISTRICT
+Student             District    Credits        Tuition
+------------------------------------------------------
+Alex Rivera         I           12        $   3,000.00
+Taylor Morgan       O           9         $   4,500.00
+Casey Lee           X           15        $  12,000.00
+Jamie Patel         G           6         $   1,500.00

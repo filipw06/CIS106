@@ -1,0 +1,5 @@
+STUDENT TUITION
+Student             District    Credits        Tuition
+------------------------------------------------------
+Alex Rivera         I           12        $   3,000.00
+Taylor Morgan       O           9         $   4,500.00

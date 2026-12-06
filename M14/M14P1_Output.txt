@@ -1,0 +1,5 @@
+EMPLOYEE BONUS
+Employee: Jordan Smith
+Salary: $52,000.00
+Enter bonus rate (example: 0.10 for 10%): Bonus rate: 10.0%
+Employee bonus: $5,200.00
