@@ -1,0 +1,18 @@
+Employee: Alex
+Salary: $45,000.00
+Bonus (10%): $4,500.00
+
+Employee: Sam
+Salary: $55,000.00
+Bonus (10%): $5,500.00
+
+Manager: Jordan
+Salary: $80,000.00
+Bonus (10%): $8,000.00
+Long term bonus: $32,000.00
+
+Manager: Taylor
+Salary: $95,000.00
+Bonus (10%): $9,500.00
+Long term bonus: $38,000.00
+

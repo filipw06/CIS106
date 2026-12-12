@@ -1,0 +1,1 @@
+M15P2: Define Car and calculate 90% of sticker price. Derive Sportcar and add selected options to discounted price. Create two cars and two sportcars. Test all eight option combinations for each sportcar.
