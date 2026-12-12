@@ -1,0 +1,20 @@
+Tickets        Price/Ticket     Total Cost
+1                     75.00          75.00
+
+Tickets        Price/Ticket     Total Cost
+4                     75.00         300.00
+
+Tickets        Price/Ticket     Total Cost
+5                     70.00         350.00
+
+Tickets        Price/Ticket     Total Cost
+9                     70.00         630.00
+
+Tickets        Price/Ticket     Total Cost
+10                    60.00         600.00
+
+Tickets        Price/Ticket     Total Cost
+24                    60.00       1,440.00
+
+Tickets        Price/Ticket     Total Cost
+25                    50.00       1,250.00

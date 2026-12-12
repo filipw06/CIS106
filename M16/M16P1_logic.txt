@@ -1,0 +1,3 @@
+Input: Number of concert tickets entered in a GUI.
+Process: Validate quantity; select price ($75 below 5, $70 for 5–9, $60 for 10–24, $50 for 25 or more); multiply quantity by price.
+Output: Quantity, price per ticket and total cost in aligned columns.
